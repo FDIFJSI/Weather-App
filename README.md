@@ -27,12 +27,12 @@
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="Screenshot 2026-10-01 174013.png" alt="Paint app screenshot"/><br />
-      <sub><b>🎨 Paint App</b></sub>
+      <img src="Screenshot 2026-12-07 193140.png" alt="Homepage Screenshot"/><br />
+      <sub><b>Home Page</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="Screenshot 2026-10-01 173712.png" alt="Task app screenshot"/><br />
-      <sub><b>✅ Task App</b></sub>
+      <img src="Screenshot 2026-12-07 193211.png" alt="Weather page Screenshot"/><br />
+      <sub><b>Weather Page</b></sub>
     </td>
   </tr>
 </table>
