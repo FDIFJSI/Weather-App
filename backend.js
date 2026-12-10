@@ -239,4 +239,5 @@ async function homepage(request, response) {
 app.get("/homepage", homepage)
 app.post("/homepage", homepage)
 //run our app
-app.listen(3000)
+let port=process.env.PORT || 3000
+app.listen(port,"0.0.0.0")
