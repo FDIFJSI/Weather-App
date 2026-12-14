@@ -16,7 +16,7 @@
 
 | App | Description | Live Demo |
 |-----|-------------|-----------|
-| 🎨 **Weather App** | Check Weather Of Any City | [Open app](https://dgnd.oneapp.dev/) |
+| 🎨 **Weather App** | Check Weather Of Any City | [Open app](https://weather-app-tendai-production.up.railway.app/homepage) |
 
 
 
